@@ -1,0 +1,39 @@
+/*
+ * FOOTER
+*/
+
+/* Contacto */
+.footer-contact {
+    background-color: #f37b21;
+    color: #ffffff;
+    padding: 30px 15px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.footer-contact h4 {
+    margin: 0 0 15px 0;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.footer-contact p {
+    margin: 8px 0;
+    /* Para alinear icono y texto */
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Logo footer */
+.footer-bottom-logo {
+    background-color: #ffffff;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.footer-bottom-logo img {
+    height: 45px;
+    width: auto;
+}

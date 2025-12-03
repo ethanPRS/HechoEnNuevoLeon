@@ -1,0 +1,110 @@
+/*
+ * CATEGORIAS
+*/
+
+/* Titulo categorias */
+.categories   h2 {
+  width: 100%;
+  max-width: 1024px; /* igual que tu .category-grid */
+  margin: 15px auto 15px auto; /* centra el título */
+  padding-left: 15px; /* opcional, alinea con cards en mobile */
+  padding-right: 15px;
+}
+
+
+/* Contenedor de las categorias */
+.category-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 15px;                  
+}
+
+/* Tarjeta Inidivdual */
+.category-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 12px;
+    text-align: center;
+    /* Quita el subrayado del enlace */
+    text-decoration: none; 
+    /* Sombra */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+
+.category-card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* Imagen de categoria */
+.card-image-placeholder {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+/* Texto de la tarjeta */
+.card-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Resalta la tarjeta */
+.category-card:hover {
+  background-color: #FF8400;
+  color: #ffffff;
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.category-card:hover .card-label {
+  color: #ffffff;
+}
+
+.category-card {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.category-card img {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.card-label {
+    margin-top: 8px;
+    font-weight: 600;
+    color: #14212F;
+}
+
+
+@media (min-width: 768px) {
+    /* Grid de categorías de 2 a 4 columnas */
+    .category-grid {
+        grid-template-columns: repeat(4, 1fr);
+        max-width: 225px;
+        margin: 0 auto;
+    }
+}
+
+@media (min-width: 1024px) {
+    /* Grid de categorías de 2 a 4 columnas */
+    .category-grid {
+        grid-template-columns: repeat(4, 1fr);
+        max-width: 225px;
+        margin: 0 auto;
+    }
+}

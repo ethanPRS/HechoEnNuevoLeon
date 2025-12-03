@@ -1,0 +1,51 @@
+ /* Navegación interna entre categorías */
+.category-nav {
+    position: sticky;
+    top: 75px;
+    background-color: #fff;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+.category-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.category-nav a {
+    text-decoration: none;
+    color: #FF8400;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 20px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.category-nav a:hover {
+    background-color: #FF8400;
+    color: #fff;
+}
+
+@media (min-width: 768px) {
+    /*
+    * Redimension del nav para que no salga de vista
+    */
+    .category-nav {
+        top: 80px;
+    }
+}
+
+@media (min-width: 1024px) {
+    /*
+    * Redimension del nav para que no salga de vista
+    */
+    .category-nav {
+        top: 100px;
+    }
+}

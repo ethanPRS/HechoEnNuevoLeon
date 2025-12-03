@@ -1,0 +1,79 @@
+/*
+ * BARRA DE BUSQUEDA
+*/
+#search-bar {
+    display: flex;         
+    align-items: center;   
+    background-color: #f5f5f5;
+    border-radius: 25px;       
+    padding: 10px 15px;
+    gap: 10px;       
+}
+
+#search-bar input {
+    /* Ocupa todo el espacio restante */
+    width: 100%;           
+    border: none;          
+    background: none;  
+    /* Quita el borde azul al hacer clic */    
+    outline: none;         
+    
+    font-size: 1rem;       
+    color: #333;           
+}
+
+#search-bar input::placeholder {
+    color: #888;
+}
+
+/* Icono de lupa */
+#search-bar img {
+    width: 30px;
+    height: 30px;
+}
+
+#search-bar {
+    grid-area: search-bar;
+}
+
+.search-container {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    min-width: 220px;
+}
+
+#search-bar img {
+    width: 22px;
+    height: 22px;
+}
+
+@media (min-width: 768px) {
+    /* Centramos nav y search */
+    .hecho-nuevo-leon {
+        max-width: 450px;
+        /* Centra el contenedor */
+        margin: 0 auto; 
+    }
+
+    #search-bar {
+        width: 100%;
+        max-width: 730px;
+        margin: 0 auto;
+    }
+}  
+
+@media (min-width: 1024px) {
+    /* Centramos nav y search */
+    .hecho-nuevo-leon {
+        max-width: 450px;
+        /* Centra el contenedor */
+        margin: 0 auto; 
+    }
+
+    #search-bar {
+        width: 100%;
+        max-width: 980px;
+        margin: 0 auto;
+    }
+}
