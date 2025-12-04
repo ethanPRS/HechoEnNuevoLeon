@@ -1,6 +1,5 @@
-import { Link } from "react-router-dom";
 import ProductCard from "../components/ProductCard";
-//import "../css/Home.css"
+import "../css/Home.css"
 
 function Home(){
     const productosRecientes = [
@@ -49,24 +48,15 @@ function Home(){
 ];
 
     return (
-    <>
-    <aside className="recent-products">
-        {productosRecientes.map((producto, numProducto) => (
-            <ProductCard
-            key={numProducto}
-            titulo = {producto.titulo}
-            imagen={producto.imagen}
-            precio={producto.precio}
-            tipo={producto.tipo}
-            descripcion={producto.descripcion}
-            />
-            
+    <section className="home-container">
+      <h2>Productos Recientes</h2>
+      <div className="recent-products-grid">
+        {productosRecientes.map((p, i) => (
+          <ProductCard key={i} {...p} />
         ))}
-    </aside>
-    
-
-    </>
-    );
+      </div>
+    </section>
+  );
 }
 
 export default Home;

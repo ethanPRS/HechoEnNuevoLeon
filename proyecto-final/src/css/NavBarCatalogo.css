@@ -1,0 +1,79 @@
+/* ============================================
+   NAV DE CATEGORÍAS DEL CATÁLOGO
+   (Versión aislada para evitar conflictos)
+============================================ */
+
+.catalogoNav {
+  position: sticky;
+  top: 70px;
+  background-color: #fff;
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  z-index: 150;
+  width: 100%;
+}
+
+/* Contenedor con max-width */
+.catalogoNav__list {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 12px;
+
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+/* Enlaces */
+.catalogoNav__link {
+  text-decoration: none;
+  color: #FF8400;
+  background-color: #ffffff;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  transition: 0.2s ease;
+  border: 1px solid #ffd0a3;
+  font-size: 0.85rem;
+
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Hover */
+.catalogoNav__link:hover {
+  background-color: #FF8400;
+  color: #fff;
+  border-color: #FF8400;
+  transform: translateY(-3px);
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .catalogoNav {
+    top: 70px;
+  }
+
+  .catalogoNav__link {
+    font-size: 0.9rem;
+    padding: 7px 14px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .catalogoNav {
+    top: 75px;
+  }
+
+  .catalogoNav__list {
+    gap: 18px;
+  }
+
+  .catalogoNav__link {
+    font-size: 1rem;
+    padding: 8px 16px;
+  }
+}

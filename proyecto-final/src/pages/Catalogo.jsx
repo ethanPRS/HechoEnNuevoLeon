@@ -1,7 +1,10 @@
+import { useState } from "react";
 import ProductCard from '../components/ProductCard';
+import SearchBar from "../components/SearchBar";
 import "../css/Catalogo.css";
 
 function Catalogo() {
+  const [search, setSearch] = useState("");
 const categorias = [
   {
     nombre: "Despensa y Alimentos",
@@ -311,43 +314,88 @@ const categorias = [
   }
 ];
 
+/* ----------------------------------------------------
+     1. Aplanamos todos los productos para poder filtrarlos
+  ------------------------------------------------------*/
+  const allProducts = categorias.flatMap(cat =>
+    cat.subcategorias.flatMap(sub =>
+      sub.productos.map(prod => ({ ...prod }))
+    )
+  );
+
+  /* ------------------------------------------------------
+     2. Hacemos el filtrado
+  --------------------------------------------------------*/
+  const filteredProducts = allProducts.filter(p =>
+    p.titulo.toLowerCase().includes(search.toLowerCase()) ||
+    p.tipo.toLowerCase().includes(search.toLowerCase()) ||
+    p.descripcion.toLowerCase().includes(search.toLowerCase())
+  );
+
 
   return (
-    <main>
-      {/* 1. Recorremos cada Categoria */}
-      {categorias.map((categoria) => (
-        <section key={categoria.id} className="category-main" id={categoria.id}>
-          {/* Titulo de Categoria */}
-          <h2>{categoria.nombre}</h2>
+    <>
+      <SearchBar onSearch={setSearch} />
+      <main className="catalogo__main">
+        {/* ------------------------------------------------------
+            SI HAY PALABRA → SOLO MOSTRAR RESULTADOS
+        -------------------------------------------------------*/}
+        {search.length > 0 ? (
+          <>
+            <h2>Resultados</h2>
 
-          {/* 2. Recorremos las Sucategorias */}
-          {categoria.subcategorias.map((subcategoria, numCategoria) => (
-            <section key={numCategoria} className="subcategory">
-              
-              {/* Titulo de Subcategoria */}
-              <h3>{subcategoria.nombre}</h3>
+            {filteredProducts.length === 0 && (
+              <p>No se encontraron productos.</p>
+            )}
 
-              <div className="product-list">
-                {/* 3. Recorremos los Productos de cada Subcategoria */}
-                {subcategoria.productos.map((producto, numProducto) => (
-                  //Info del Producto
-                   <ProductCard 
-                      key={numProducto}
-                      titulo={producto.titulo}
-                      imagen={producto.imagen}
-                      precio={producto.precio}
-                      tipo={producto.tipo}
-                      descripcion={producto.descripcion}
-                   />
-                ))}
-              </div>
+            <div className="catalogo__productList">
+              {filteredProducts.map((producto, i) => (
+                <ProductCard
+                  key={i}
+                  titulo={producto.titulo}
+                  imagen={producto.imagen}
+                  precio={producto.precio}
+                  tipo={producto.tipo}
+                  descripcion={producto.descripcion}
+                />
+              ))}
+            </div>
+          </>
+        ) : (
+          /* ------------------------------------------------------
+              SI NO HAY BÚSQUEDA → MOSTRAR CATÁLOGO COMPLETO
+          --------------------------------------------------------*/
+          categorias.map((categoria) => (
+            <section
+              key={categoria.id}
+              className="catalogo__category"
+              id={categoria.id}
+            >
+              <h2>{categoria.nombre}</h2>
 
+              {categoria.subcategorias.map((subcategoria, idx) => (
+                <section key={idx} className="catalogo__subcategory">
+                  <h3>{subcategoria.nombre}</h3>
+
+                  <div className="catalogo__productList">
+                    {subcategoria.productos.map((producto, i) => (
+                      <ProductCard
+                        key={i}
+                        titulo={producto.titulo}
+                        imagen={producto.imagen}
+                        precio={producto.precio}
+                        tipo={producto.tipo}
+                        descripcion={producto.descripcion}
+                      />
+                    ))}
+                  </div>
+                </section>
+              ))}
             </section>
-          ))}
-          
-        </section>
-      ))}
-    </main>
+          ))
+        )}
+      </main>
+    </>
   );
 }
 

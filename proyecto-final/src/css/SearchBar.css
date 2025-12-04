@@ -1,79 +1,57 @@
-/*
- * BARRA DE BUSQUEDA
-*/
+.searchbar-container {
+  grid-area: search-bar; /* Mantén tu configuración de Grid */
+  
+  /* --- Propiedades para hacerlo Sticky --- */
+  position: sticky;
+  top: 210px;           /* Se pega al techo de la pantalla */
+  z-index: 1000;    /* Se asegura de estar encima de todo lo demás */
+  background-color: #fff; /* IMPORTANTE: Fondo blanco para tapar lo que pasa por debajo al hacer scroll */
+  padding: 10px 0;  /* Un poco de aire arriba y abajo */
+}
+
 #search-bar {
-    display: flex;         
-    align-items: center;   
-    background-color: #f5f5f5;
-    border-radius: 25px;       
-    padding: 10px 15px;
-    gap: 10px;       
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 25px;
+  padding: 10px 15px;
+  gap: 10px;
+  
+  /* Opcional: limitar el ancho máximo para que no se vea gigante en iPad/Laptop */
+  max-width: 600px; 
+  margin: 0 auto;   /* Centrarlo si limitas el ancho */
+}
+
+#search-bar img {
+  width: 24px;
+  height: 24px;
 }
 
 #search-bar input {
-    /* Ocupa todo el espacio restante */
-    width: 100%;           
-    border: none;          
-    background: none;  
-    /* Quita el borde azul al hacer clic */    
-    outline: none;         
-    
-    font-size: 1rem;       
-    color: #333;           
+  width: 100%;
+  border: none;
+  background: none;
+  outline: none;
+  font-size: 1rem;
 }
 
-#search-bar input::placeholder {
-    color: #888;
-}
-
-/* Icono de lupa */
-#search-bar img {
-    width: 30px;
-    height: 30px;
-}
-
-#search-bar {
-    grid-area: search-bar;
-}
-
-.search-container {
-    flex: 1;
-    display: flex;
-    justify-content: flex-end;
-    min-width: 220px;
-}
-
-#search-bar img {
-    width: 22px;
-    height: 22px;
-}
-
-@media (min-width: 768px) {
-    /* Centramos nav y search */
-    .hecho-nuevo-leon {
-        max-width: 450px;
-        /* Centra el contenedor */
-        margin: 0 auto; 
+@media (min-width: 342px) {
+    .searchbar-container {
+        top: 170px;
     }
 
-    #search-bar {
-        width: 100%;
-        max-width: 730px;
-        margin: 0 auto;
+}
+
+/* Tablet */
+@media (min-width: 658px) {
+    .searchbar-container {
+        top: 120px;
     }
-}  
+
+}
 
 @media (min-width: 1024px) {
-    /* Centramos nav y search */
-    .hecho-nuevo-leon {
-        max-width: 450px;
-        /* Centra el contenedor */
-        margin: 0 auto; 
-    }
-
-    #search-bar {
-        width: 100%;
-        max-width: 980px;
-        margin: 0 auto;
+    .searchbar-container {
+        top: 135px;
     }
 }

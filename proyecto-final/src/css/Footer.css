@@ -1,39 +1,34 @@
-/*
- * FOOTER
-*/
-
-/* Contacto */
 .footer-contact {
-    background-color: #f37b21;
-    color: #ffffff;
-    padding: 30px 15px;
-    text-align: center;
-    font-size: 0.9rem;
+background-color: #f37b21;
+color: #ffffff;
+padding: 30px 15px;
+text-align: center;
 }
+
 
 .footer-contact h4 {
-    margin: 0 0 15px 0;
-    font-weight: bold;
-    font-size: 1.1rem;
+font-size: 1.1rem;
+margin-bottom: 15px;
+font-weight: bold;
 }
+
 
 .footer-contact p {
-    margin: 8px 0;
-    /* Para alinear icono y texto */
-    display: flex; 
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
+display: flex;
+justify-content: center;
+gap: 10px;
+margin: 6px 0;
 }
 
-/* Logo footer */
+
 .footer-bottom-logo {
-    background-color: #ffffff;
-    padding: 25px 15px;
-    text-align: center;
+background-color: #ffffff;
+text-align: center;
+padding: 20px 15px;
 }
+
 
 .footer-bottom-logo img {
-    height: 45px;
-    width: auto;
+height: 45px;
+width: auto;
 }

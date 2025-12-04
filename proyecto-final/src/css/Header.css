@@ -1,134 +1,32 @@
-/* 
- * ESTILO HEADER
-*/
 .site-header {
-    position: sticky;
-    /* Se pega al borde superior */        
-    top: 0;                  
-    z-index: 1000; 
-    display: flex;    
-    align-items: center;
-    justify-content: flex-start; 
-    padding: 12px;         
-    gap: 12px;             
-    background-color: #FF8400;
-    /* Linea divisoria */
-    border-bottom: 2px solid #ffffff; 
+position: sticky;
+top: 0;
+z-index: 1000;
+display: flex;
+align-items: center;
+gap: 12px;
+padding: 12px;
+background-color: #FF8400;
+border-bottom: 2px solid #ffffff;
 }
 
-/*
- * BOTON HAMBURGESA 
-*/
-.header-hamburger-botton {
-    background-color: hsl(0, 0%, 100%);  
-    border-radius: 50%;
-    width: 40px;
-    height: 40px; 
-    border: none;
-    
-    /* Centramos el ícono SVG dentro del círculo */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    
-    /* Para que aparezca la manita al pasar el mouse */
-    cursor: pointer;
-}
-
-.logo-placeholder-hamburger{
-    width: 20px;
-    height: 20px;
-}
-.logo-placeholder-hamburger img {
-    width: 100%;
-    height: 100%; 
-    /* Evita que la imagen se deforme */
-    object-fit: contain; 
-}
-
-/*
- * LOGO 
-*/
 .logo-placeholder {
-    width: 50px;
-    height: 50px;
+width: 50px;
+height: 50px;
 }
+
 
 .logo-placeholder img {
-    width: 100%;
-    height: 100%; 
-    /* Evita que la imagen se deforme */
-    object-fit: contain; 
+width: 100%;
+height: 100%;
+object-fit: contain;
 }
 
-/*
- * NOMBRE DEL SITIO
-*/
+
 .site-name {
-    font-weight: bold;
-    font-size: 1.1rem; 
-    color: #ffffff;
-    border-left: 2px solid #ffffff;
-    padding-left: 12px;             
-}
-
-@media (min-width: 768px) {
-    /*
-    * Redimension hamburgesa 
-    */
-    .header-hamburger-botton {
-        width: 40px;
-        height: 40px; 
-        border: none;
-    }
-    .logo-placeholder-hamburger{
-        width: 25px;
-        height: 25px;
-    }
-    .logo-placeholder-hamburger img {
-    width: 100%;
-    height: 100%; 
-    /* Evita que la imagen se deforme */
-    object-fit: contain; 
-    }
-
-    /*
-    * Redimension logo
-    */
-    .logo-placeholder {
-        width: 60px;
-        height: 60px;
-    }
-
-
-}
-
-@media (min-width: 1024px) {
-    /*
-    * Redimension hamburgesa 
-    */
-    .header-hamburger-botton {
-        width: 60px;
-        height: 60px; 
-        border: none;
-    }
-    .logo-placeholder-hamburger{
-        width: 35px;
-        height: 35px;
-    }
-    .logo-placeholder-hamburger img {
-    width: 100%;
-    height: 100%; 
-    /* Evita que la imagen se deforme */
-    object-fit: contain; 
-    }
-
-    /*
-    * Redimension logo
-    */
-    .logo-placeholder {
-        width: 80px;
-        height: 80px;
-    }
-
+font-weight: bold;
+font-size: 1.1rem;
+color: #fff;
+border-left: 2px solid #fff;
+padding-left: 12px;
 }

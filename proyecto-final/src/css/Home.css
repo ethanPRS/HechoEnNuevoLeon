@@ -1,0 +1,87 @@
+.home-container {
+padding: 20px;
+grid-area: aside;
+align-items: center;
+}
+
+
+.home-container .product-card {
+  width: 100%;
+  /* CAMBIO: Aumentamos el tamaño máximo para que se vean grandes */
+  max-width: 330px; 
+  
+  /* Estilos de caja */
+  background-color: #fff; /* Asegura fondo blanco si no lo tiene */
+  border-radius: 12px;    /* Bordes redondeados modernos */
+  padding: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra suave para resaltar */
+  
+  /* CENTRADO DE CONTENIDO (Texto e Imagen) */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centra horizontalmente imagen y textos */
+  text-align: center;  /* Centra el texto dentro de los párrafos */
+  
+  margin: 0 auto;      /* Centra la tarjeta en su celda */
+  transition: transform 0.2s ease; /* Efecto suave al pasar el mouse */
+}
+
+/* Efecto opcional al pasar el mouse */
+.home-container .product-card:hover {
+  transform: translateY(-5px);
+}
+
+.home-container .product-card img {
+  width: 100%;
+  /* CAMBIO: Aumentamos la altura para que la imagen sea protagonista */
+  height: 200px;       
+  object-fit: contain; /* 'contain' muestra toda la imagen sin recortar, 'cover' la recorta para llenar */
+  margin-bottom: 10px; /* Espacio entre imagen y título */
+}
+
+.recent-products-grid {
+  display: grid;
+  gap: 24px; /* Un poco más de espacio entre tarjetas */
+  
+  /* MÓVIL Y TABLET: Se adapta automático (1 o 2 columnas según quepan) */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  width: 100%;
+  max-width: 1030px;
+  margin: 0 auto;
+}
+
+.home-container .product-card a {
+  text-decoration: none;
+  color: inherit; /* Opcional: Para que el texto no se ponga azul de enlace */
+}
+
+/* Título de las categorías */
+.home-container h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #14212F;
+  border-left: none;
+  padding-left: 0;
+
+  /* --- CAMBIOS AQUÍ --- */
+  width: fit-content;    /* La caja se ajusta al ancho del texto */
+  display: block;        /* Asegura comportamiento de bloque */
+  margin: 0 auto 20px;   /* 'auto' a los lados lo CENTRA. 20px es el margen inferior */
+  text-align: center;    
+  /* -------------------- */
+
+  border-bottom: 4px solid #FF8400;
+  padding-bottom: 6px;
+}
+
+/* ESCRITORIO (PC/Laptop): A partir de 1024px, fuerza EXACTAMENTE 3 columnas */
+@media (min-width: 1024px) {
+  .recent-products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+
+

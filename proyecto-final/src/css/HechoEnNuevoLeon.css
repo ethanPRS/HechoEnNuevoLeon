@@ -1,0 +1,14 @@
+.hecho-nuevo-leon {
+    display: flex;
+    justify-content: center;
+}
+
+.hecho-nuevo-leon img {
+    max-width: 250px;
+    height: auto;
+    object-fit: contain;
+}
+
+.hecho-nuevo-leon-background {
+    background-color: #FF8400;
+}

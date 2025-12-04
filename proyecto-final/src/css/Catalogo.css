@@ -1,8 +1,87 @@
-/* Tarjetas de producto */
-.product-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+/* ======================================================
+   CONTENEDOR GENERAL
+====================================================== */
+.catalogo__main {
+  padding: 20px 15px;
+  max-width: 1024px;
+  margin: 0 auto;
+
+  /* ✔ Centramos todo el contenido */
+  text-align: center;
+}
+
+/* ======================================================
+   CATEGORÍA PRINCIPAL
+====================================================== */
+.catalogo__category {
+  margin-bottom: 40px;
+}
+
+/* ✔ TÍTULO DE CATEGORÍA CENTRADO */
+.catalogo__category h2 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #14212F;
+
+  border-left: none;      /* quitamos borde lateral */
+  padding-left: 0;
+
+  text-align: center;     /* ✔ CENTRADO */
+  display: inline-block;  /* evita que se estire */
+  border-bottom: 4px solid #FF8400; /* ✔ Nueva línea decorativa centrada */
+  padding-bottom: 6px;
+}
+
+/* ======================================================
+   SUBCATEGORÍAS
+====================================================== */
+.catalogo__subcategory {
+  margin-bottom: 25px;
+}
+
+/* ✔ TÍTULO DE SUBCATEGORÍA CENTRADO */
+.catalogo__subcategory h3 {
+  font-size: 1.2rem;
+  margin: 10px 0 15px 0;
+  color: #FF8400;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ======================================================
+   LISTA DE PRODUCTOS
+====================================================== */
+.catalogo__productList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); 
+  gap: 15px;
+
+  justify-content: center; /* ✔ centra la grid completa */
+  justify-items: center;   /* ✔ centra cada tarjeta */
+}
+
+.catalogo__subcategory .product-card a {
+  text-decoration: none;
+  color: inherit; /* Opcional: Para que el texto no se ponga azul de enlace */
+}
+
+.catalogo__productList .product-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Tablet */
+@media (min-width: 768px) {
+  .catalogo__productList {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .catalogo__productList {
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    max-width: 1024px;
-    margin: 0 auto;
+  }
 }

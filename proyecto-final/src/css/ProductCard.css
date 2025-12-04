@@ -1,21 +1,42 @@
 .product-card {
-    background-color: #ffffff;
-    margin-bottom: 20px;
-    border-radius: 20px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-    padding: 15px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+background: #fff;
+border-radius: 20px;
+padding: 15px;
+box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+transition: .3s;
+width: 100%;
+margin: 0 auto;
+
 }
 
-/* Titulo del producto */
-.product-card h3 {
+
+.product-card img {
+width: 100%;
+height: 200px;
+object-fit: contain;
+border-radius: 16px;
+}
+
+
+.product-info {
+display: flex;
+justify-content: center;
+gap: 6px;
+}
+
+.product-info {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+
+.price {
     font-weight: bold;
     color: #333;
-    margin: 0 0 5px 0;
 }
 
-/* Descripción del producto */
-.product-card .product-description {
+.product-description {
     font-size: 0.9rem;
     color: #777;
     /* Separa las lineas de texto */
@@ -24,62 +45,6 @@
 }
 
 .product-card a {
-    /* fuerza a quitar el subrayado */
-  text-decoration: none !important; 
-  color: inherit !important;        
-  display: block;                   
-}
-
-.product-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 5px 14px rgba(0,0,0,0.12);
-}
-
-.product-card img {
-width: 100%;
-  min-height: 200px;              
-  object-fit:contain;        
-  border-top-left-radius: 16px;
-  border-top-right-radius: 16px;
-  display: block;
-}
-
-/* Info del producto */
-.product-info {
-    display: flex;
-    justify-content: center;
-    gap: 6px;
-    margin-bottom: 6px;
-    color: #555;
-    flex-wrap: wrap;
-}
-
-.product-info .price {
-    font-weight: bold;
-    color: #333;
-}
-
-.product-info .divider {
-    margin: 0 5px;
-    color: #ccc; 
-}
-
-
-@media (min-width: 768px) {
-    /* Reajuste Tarjeta de Producto Reciente */
-    .product-card {
-        max-width: 440px;
-        margin-bottom: 0;
-        width: 100%;
-    }
-
-}
-
-@media (min-width: 1024px) {
-    /* Reajuste Tarjeta de Producto Reciente */
-    .product-card {
-        max-width: 900px;
-        margin-bottom: 0;
-        width: 100%;
-    }
+  text-decoration: none;   
+  color: inherit;         
 }

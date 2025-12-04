@@ -1,0 +1,23 @@
+.emp-social-row {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.emp-icn {
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: #ffc280;
+  border: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emp-icn img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}

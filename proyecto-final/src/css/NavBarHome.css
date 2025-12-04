@@ -1,110 +1,106 @@
-/*
- * CATEGORIAS
-*/
-
-/* Titulo categorias */
-.categories   h2 {
-  width: 100%;
-  max-width: 1024px; /* igual que tu .category-grid */
-  margin: 15px auto 15px auto; /* centra el título */
-  padding-left: 15px; /* opcional, alinea con cards en mobile */
-  padding-right: 15px;
+/* =====================================
+   CONTENEDOR PRINCIPAL
+===================================== */
+.categories {
+  padding: 20px 15px;
+  max-width: 1024px;
+  margin: 0 auto;
 }
 
+.categories h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #14212F;
+  border-left: none;
+  padding-left: 0;
 
-/* Contenedor de las categorias */
+  /* --- CAMBIOS AQUÍ --- */
+  width: fit-content;    /* La caja se ajusta al ancho del texto */
+  display: block;        /* Asegura comportamiento de bloque */
+  margin: 0 auto 20px;   /* 'auto' a los lados lo CENTRA. 20px es el margen inferior */
+  text-align: center;    
+  /* -------------------- */
+
+  border-bottom: 4px solid #FF8400;
+  padding-bottom: 6px;
+}
+
+/* =====================================
+   GRID DE CATEGORÍAS
+===================================== */
 .category-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr; 
-    gap: 15px;                  
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
 }
 
-/* Tarjeta Inidivdual */
+/* =====================================
+   TARJETAS DE CATEGORÍA
+===================================== */
 .category-card {
-    background-color: #ffffff;
-    border-radius: 20px;
-    padding: 12px;
-    text-align: center;
-    /* Quita el subrayado del enlace */
-    text-decoration: none; 
-    /* Sombra */
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 12px;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: all 0.25s ease;
+  color: inherit;
 }
 
+/* Imagen */
+.card-image-placeholder {
+  width: 100%;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  border-radius: 12px;
+}
 
 .category-card img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    border-radius: 12px;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
-
-/* Imagen de categoria */
-.card-image-placeholder {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    border-radius: 12px;
-    overflow: hidden;
-}
-
-
-/* Texto de la tarjeta */
+/* Etiqueta */
 .card-label {
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: #333;
+  display: block;
+  margin-top: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #14212F;
 }
 
-/* Resalta la tarjeta */
+/* =====================================
+   EFECTOS HOVER
+===================================== */
 .category-card:hover {
   background-color: #FF8400;
-  color: #ffffff;
-  transform: translateY(-6px);
-  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.18);
 }
 
 .category-card:hover .card-label {
   color: #ffffff;
 }
 
-.category-card {
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
+/* =====================================
+   RESPONSIVE
+===================================== */
 
-.category-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-.category-card img {
-    width: 100%;
-    border-radius: 12px;
-    object-fit: cover;
-}
-
-.card-label {
-    margin-top: 8px;
-    font-weight: 600;
-    color: #14212F;
-}
-
-
+/* Tablet */
 @media (min-width: 768px) {
-    /* Grid de categorías de 2 a 4 columnas */
-    .category-grid {
-        grid-template-columns: repeat(4, 1fr);
-        max-width: 225px;
-        margin: 0 auto;
-    }
+  .category-grid {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1024px;
+    margin: 0 auto;
+  }
 }
 
+/* Desktop */
 @media (min-width: 1024px) {
-    /* Grid de categorías de 2 a 4 columnas */
-    .category-grid {
-        grid-template-columns: repeat(4, 1fr);
-        max-width: 225px;
-        margin: 0 auto;
-    }
+  .category-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
 }

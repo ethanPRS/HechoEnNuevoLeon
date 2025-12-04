@@ -1,0 +1,208 @@
+/* ============================================
+   ESTILOS DEL PERFIL DE EMPRENDEDOR
+   (Todo bajo prefijo emp- para no chocar)
+============================================ */
+
+.emp-main {
+  padding-bottom: 50px;
+}
+
+/* --- TOPBAR --- */
+.emp-topbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+.emp-topbar__back img {
+  width: 28px;
+}
+
+.emp-topbar__title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-align: center;
+  flex: 1;
+}
+
+/* --- Imagen Principal --- */
+.emp-mainImage img {
+  width: 100%;
+  display: block;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+/* --- Info del emprendedor --- */
+.emp-info {
+  padding: 15px;
+  text-align: center; /* ✔ CENTRAR TODO */
+}
+
+.emp-info__header {
+  margin-bottom: 10px;
+}
+
+.emp-info__name {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.emp-info__subtitle {
+  margin: 0;
+  color: #777;
+}
+
+/* --- Descripción --- */
+.emp-description {
+  text-align: center; /* ✔ CENTRAR */
+}
+
+.emp-description__title {
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.emp-description__text {
+  line-height: 1.5;
+}
+
+.emp-description__more {
+  color: #ff8400;
+  font-weight: 600;
+}
+
+/* --- Productos --- */
+.emp-products {
+  padding: 15px;
+  text-align: center; /* ✔ TITULO Y PRODUCTOS CENTRADOS */
+}
+
+.emp-products__title {
+  margin-bottom: 12px;
+}
+
+.emp-products__list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 15px;
+}
+
+.emp-products__item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  text-align: center; /* ✔ NOMBRE Y PRECIO CENTRADOS */
+}
+
+.emp-products__thumb img {
+  width: 100%;
+  object-fit: contain;
+  height: 120px;
+}
+
+.emp-products__name {
+  font-weight: 600;
+  display: block;
+  margin-top: 8px;
+}
+
+.emp-products__price {
+  color: #333;
+  font-weight: bold;
+}
+
+/* --- Redes Sociales --- */
+.emp-social {
+  padding: 15px;
+  text-align: center;
+}
+
+.emp-social__title {
+  margin-bottom: 15px;
+}
+
+/* Contenedor */
+.emp-social__row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* BOTÓN REDONDO */
+.emp-social__btn {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: none;
+  background-color: #ffc182; /* ✔ Color durazno */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+
+  transition: transform 0.2s ease;
+}
+
+/* HOVER */
+.emp-social__btn:hover {
+  transform: scale(1.08);
+}
+
+/* Ícono */
+.emp-social__btn img {
+  width: 32px;
+  height: 32px;
+  filter: brightness(0); /* ✔ Negro sólido */
+}
+
+
+/* --- CTA FIJA --- */
+.emp-cta {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: transparent;
+  padding: 12px;
+  z-index: 999; /* encima de todo */
+  display: flex;
+  justify-content: center;
+}
+
+.emp-cta__button {
+  width: 100%;
+  max-width: 600px; /* para que no se vea demasiado grande en desktop */
+  padding: 14px 20px;
+  background-color: #ff8400;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0px -3px 12px rgba(0,0,0,0.12);
+}
+
+.emp-cta__button:hover {
+    transform: scale(1.08);
+}
+
+.emp-main {
+  padding-bottom: 120px; /* espacio para el botón fijo */
+}
+
+
+/* --- RESPONSIVE --- */
+@media (min-width: 768px) {
+  .emp-products__list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .emp-mainImage img {
+    max-width: 650px;
+  }
+}
