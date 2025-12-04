@@ -1,12 +1,10 @@
 .searchbar-container {
-  grid-area: search-bar; /* Mantén tu configuración de Grid */
-  
-  /* --- Propiedades para hacerlo Sticky --- */
+  grid-area: search-bar;   
   position: sticky;
-  top: 210px;           /* Se pega al techo de la pantalla */
-  z-index: 1000;    /* Se asegura de estar encima de todo lo demás */
-  background-color: #fff; /* IMPORTANTE: Fondo blanco para tapar lo que pasa por debajo al hacer scroll */
-  padding: 10px 0;  /* Un poco de aire arriba y abajo */
+  top: 210px;           
+  z-index: 1000;    
+  background-color: #fff; 
+  padding: 10px 0;  
 }
 
 #search-bar {
@@ -16,10 +14,8 @@
   border-radius: 25px;
   padding: 10px 15px;
   gap: 10px;
-  
-  /* Opcional: limitar el ancho máximo para que no se vea gigante en iPad/Laptop */
   max-width: 600px; 
-  margin: 0 auto;   /* Centrarlo si limitas el ancho */
+  margin: 0 auto;  
 }
 
 #search-bar img {
@@ -35,6 +31,7 @@
   font-size: 1rem;
 }
 
+/* Celular - Evita conflictos con el diseño */
 @media (min-width: 342px) {
     .searchbar-container {
         top: 170px;
@@ -42,7 +39,7 @@
 
 }
 
-/* Tablet */
+/* Tablet (Se jausta antes para no crear conflcitos)*/
 @media (min-width: 658px) {
     .searchbar-container {
         top: 120px;
@@ -50,6 +47,7 @@
 
 }
 
+/* Tablet */
 @media (min-width: 1024px) {
     .searchbar-container {
         top: 135px;

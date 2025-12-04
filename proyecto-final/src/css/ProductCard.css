@@ -39,7 +39,6 @@ gap: 6px;
 .product-description {
     font-size: 0.9rem;
     color: #777;
-    /* Separa las lineas de texto */
     line-height: 1.5; 
     margin: 0;
 }

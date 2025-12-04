@@ -314,18 +314,18 @@ const categorias = [
   }
 ];
 
-/* ----------------------------------------------------
-     1. Aplanamos todos los productos para poder filtrarlos
-  ------------------------------------------------------*/
+  /*
+  Aplanamos todos los productos para poder filtrarlos
+  */
   const allProducts = categorias.flatMap(cat =>
     cat.subcategorias.flatMap(sub =>
       sub.productos.map(prod => ({ ...prod }))
     )
   );
 
-  /* ------------------------------------------------------
-     2. Hacemos el filtrado
-  --------------------------------------------------------*/
+    /* 
+    Hacemos el filtrado
+    */
   const filteredProducts = allProducts.filter(p =>
     p.titulo.toLowerCase().includes(search.toLowerCase()) ||
     p.tipo.toLowerCase().includes(search.toLowerCase()) ||
@@ -337,9 +337,7 @@ const categorias = [
     <>
       <SearchBar onSearch={setSearch} />
       <main className="catalogo__main">
-        {/* ------------------------------------------------------
-            SI HAY PALABRA → SOLO MOSTRAR RESULTADOS
-        -------------------------------------------------------*/}
+        {/* SI HAY PALABRA, SOLO MOSTRAR RESULTADOS*/}
         {search.length > 0 ? (
           <>
             <h2>Resultados</h2>
@@ -362,9 +360,7 @@ const categorias = [
             </div>
           </>
         ) : (
-          /* ------------------------------------------------------
-              SI NO HAY BÚSQUEDA → MOSTRAR CATÁLOGO COMPLETO
-          --------------------------------------------------------*/
+          /* SI NO HAY BÚSQUEDA, MOSTRAR CATÁLOGO COMPLETO */
           categorias.map((categoria) => (
             <section
               key={categoria.id}

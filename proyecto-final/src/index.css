@@ -1,6 +1,5 @@
-/* index.css RECOMENDADO */
 :root {
-  font-family: 'Poppins', sans-serif; /* Tu fuente global */
+  font-family: 'Poppins', sans-serif;
   line-height: 1.5;
   font-weight: 400;
   color-scheme: light;
@@ -10,7 +9,7 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Reseteo básico */
+/* Reseteo */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -24,4 +23,3 @@ body {
   background-color: #ffffff;
 }
 
-/* Elimina los estilos que afectan a #root y body que venían por defecto */

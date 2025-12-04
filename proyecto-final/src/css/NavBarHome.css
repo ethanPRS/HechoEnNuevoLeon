@@ -1,6 +1,4 @@
-/* =====================================
-   CONTENEDOR PRINCIPAL
-===================================== */
+
 .categories {
   padding: 20px 15px;
   max-width: 1024px;
@@ -14,29 +12,22 @@
   border-left: none;
   padding-left: 0;
 
-  /* --- CAMBIOS AQUÍ --- */
-  width: fit-content;    /* La caja se ajusta al ancho del texto */
-  display: block;        /* Asegura comportamiento de bloque */
-  margin: 0 auto 20px;   /* 'auto' a los lados lo CENTRA. 20px es el margen inferior */
+  width: fit-content;    
+  display: block;        
+  margin: 0 auto 20px; 
   text-align: center;    
-  /* -------------------- */
 
   border-bottom: 4px solid #FF8400;
   padding-bottom: 6px;
 }
 
-/* =====================================
-   GRID DE CATEGORÍAS
-===================================== */
 .category-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 15px;
 }
 
-/* =====================================
-   TARJETAS DE CATEGORÍA
-===================================== */
+
 .category-card {
   background-color: #ffffff;
   border-radius: 20px;
@@ -71,9 +62,6 @@
   color: #14212F;
 }
 
-/* =====================================
-   EFECTOS HOVER
-===================================== */
 .category-card:hover {
   background-color: #FF8400;
   transform: translateY(-4px);
@@ -84,9 +72,6 @@
   color: #ffffff;
 }
 
-/* =====================================
-   RESPONSIVE
-===================================== */
 
 /* Tablet */
 @media (min-width: 768px) {

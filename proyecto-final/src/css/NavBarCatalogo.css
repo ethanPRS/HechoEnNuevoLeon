@@ -1,7 +1,3 @@
-/* ============================================
-   NAV DE CATEGORÍAS DEL CATÁLOGO
-   (Versión aislada para evitar conflictos)
-============================================ */
 
 .catalogoNav {
   position: sticky;
@@ -13,7 +9,7 @@
   width: 100%;
 }
 
-/* Contenedor con max-width */
+/* Contenedor */
 .catalogoNav__list {
   max-width: 900px;
   margin: 0 auto;
@@ -42,7 +38,6 @@
   align-items: center;
 }
 
-/* Hover */
 .catalogoNav__link:hover {
   background-color: #FF8400;
   color: #fff;

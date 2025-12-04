@@ -6,9 +6,6 @@ import Catalogo from "./pages/Catalogo";
 import EmprendedorLayout from "./layouts/EmprendedorLayout";
 import Emprendedor from "./pages/Emprendedor";
 
-//Hacer product card para home
-//Hacer home.jsx 
-
 function App() {
   return (
     <BrowserRouter>
